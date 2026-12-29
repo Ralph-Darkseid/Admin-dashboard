@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header><h1>Store dashboard</h1><p>Sample data</p></header>
+  <aside>
+    <a href="#stats">Overview</a>
+    <a href="#orders">Orders</a>
+  </aside>
+  <main>
+    <section id="stats" class="stats">
+      <article><p>Sales</p><strong>₦482,000</strong></article>
+      <article><p>Orders</p><strong>126</strong></article>
+      <article><p>Customers</p><strong>89</strong></article>
+    </section>
+    <section id="orders" class="table">
+      <h2>Recent orders</h2>
+      <table>
+        <thead><tr><th>Order</th><th>Item</th><th>Status</th><th>Total</th></tr></thead>
+        <tbody>
+          <tr><td>#1001</td><td>Backpack</td><td><span class="ok">Paid</span></td><td>₦18,000</td></tr>
+          <tr><td>#1002</td><td>Sneakers</td><td><span class="wait">Pending</span></td><td>₦35,000</td></tr>
+          <tr><td>#1003</td><td>Headphones</td><td><span class="ok">Paid</span></td><td>₦22,500</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</div>
+</body>
+</html>

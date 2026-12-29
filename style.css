@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f2f2f2; color: #222; }
+header, main { padding: 20px; }
+aside { background: #222; padding: 15px 20px; }
+aside a { color: white; margin-right: 20px; }
+.stats { display: flex; flex-wrap: wrap; gap: 15px; }
+.stats article { background: white; padding: 15px; flex: 1; }
+.table { overflow-x: auto; }
+table { width: 100%; background: white; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+.ok { color: green; }
+.wait { color: #996600; }
